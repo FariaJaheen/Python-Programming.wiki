@@ -27,3 +27,11 @@
      else:
         <block N+1>
   if **statement with** elif **clauses and optional final** else **clause**. **The block of the first true condition is executed. If no condition is true, the optional else clause's block is executed**.
+
+
+## **Takeaways**
+1. "if" statements: To execute code based on a condition.
+2. "else" clauses:  To make a choice based on a condition.
+3. "elif" clauses: To make a choice based on several conditions.
+4. "while" loops: To repeat parts of a program.
+5. ". or dot notation": module.function or module.element. The dot notation is similar to the possessive in English; "Faria's Ferrari" means that it's the Ferrari that belong to Faria. Likewise, dot notation can be used to access different elements of imported modules.
